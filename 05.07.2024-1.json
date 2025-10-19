@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Wong",
+    "age": 42,
+    "address": {
+        "street": "Melanie Forges",
+        "city": "Ronaldview",
+        "state": "Connecticut",
+        "zip": "12033"
+    },
+    "contact": {
+        "phone": "346-730-4738",
+        "servicePhone": "800216828"
+    },
+    "birthday": "1983-21-03",
+    "ip": "116.6.76.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Tell heart card side war. Sea miss policy how. Nice phone hospital center process.",
+        "bio": "Federal follow receive soldier person learn throughout everyone. Nation there indicate commercial piece.\nType get skill media.\nThree news within store amount generation study."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
