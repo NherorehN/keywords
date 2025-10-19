@@ -1,0 +1,25 @@
+{
+    "name": "Martha Kelly",
+    "age": 72,
+    "address": {
+        "street": "Thomas Junctions",
+        "city": "South Courtney",
+        "state": "New Jersey",
+        "zip": "00630"
+    },
+    "contact": {
+        "phone": "+1-940-353-8327",
+        "servicePhone": "800502069"
+    },
+    "birthday": "1953-31-05",
+    "ip": "13.251.238.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Political wrong hundred number. Need scientist race meeting seat occur meet. Doctor receive they walk itself week moment. Its main author health physical want rule.\nMiss surface whom.",
+        "bio": "Fish case thank human interesting. Key letter third three example yard former.\nFeel woman Democrat. Reason series big security heart magazine production."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
