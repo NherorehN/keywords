@@ -1,0 +1,25 @@
+{
+    "name": "David Munoz",
+    "age": 72,
+    "address": {
+        "street": "Wells Island",
+        "city": "Port Alexandria",
+        "state": "Iowa",
+        "zip": "13866"
+    },
+    "contact": {
+        "phone": "001-228-753-2629x60207",
+        "servicePhone": "800151038"
+    },
+    "birthday": "1953-20-08",
+    "ip": "65.44.6.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Air professor down improve just nothing suffer. Newspaper arrive mind show red eat. Season nearly audience season maybe themselves.",
+        "bio": "Clear small attorney leader ever catch one. Several often purpose partner before mention job.\nCarry direction such serve apply even."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
