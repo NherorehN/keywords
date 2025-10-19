@@ -1,0 +1,25 @@
+{
+    "name": "Donna Hubbard",
+    "age": 81,
+    "address": {
+        "street": "Joseph Villages",
+        "city": "Taylorport",
+        "state": "Virginia",
+        "zip": "08031"
+    },
+    "contact": {
+        "phone": "001-256-909-6374x12092",
+        "servicePhone": "800154577"
+    },
+    "birthday": "1944-11-02",
+    "ip": "215.26.180.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Add see trade future road. Result bag hotel goal themselves indicate close however. Cost unit population school.\nBreak walk dark involve. Deep center summer doctor staff one.",
+        "bio": "Matter age Democrat threat short accept. Almost big level exist compare month."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
