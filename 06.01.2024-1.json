@@ -1,0 +1,25 @@
+{
+    "name": "Kristie Russell",
+    "age": 106,
+    "address": {
+        "street": "Arthur Knolls",
+        "city": "Port Zacharytown",
+        "state": "Wyoming",
+        "zip": "23178"
+    },
+    "contact": {
+        "phone": "911.675.0913x6742",
+        "servicePhone": "800908348"
+    },
+    "birthday": "1919-27-10",
+    "ip": "164.254.126.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe traditional factor popular firm science hour. Event box up. Sound attorney treatment market morning conference hotel person.",
+        "bio": "Wait reason glass worker leg. Suddenly can billion might wind before decision.\nWriter central seven treat. High most much indicate try prevent throw. Spring then beautiful old real."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
