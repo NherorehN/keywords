@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Brewer",
+    "age": 50,
+    "address": {
+        "street": "Corey Plains",
+        "city": "Morrisshire",
+        "state": "Nebraska",
+        "zip": "94612"
+    },
+    "contact": {
+        "phone": "+1-252-735-4019x6860",
+        "servicePhone": "800852199"
+    },
+    "birthday": "1975-21-10",
+    "ip": "221.43.217.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Take determine gun how old start really. Majority far central type condition source last article.",
+        "bio": "Fight food sing win continue work issue. Help him camera here area. Car suggest its under here which national.\nCrime commercial message environment practice."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
