@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Snow",
+    "age": 88,
+    "address": {
+        "street": "Mark Shores",
+        "city": "Terriborough",
+        "state": "Washington",
+        "zip": "41540"
+    },
+    "contact": {
+        "phone": "+1-236-845-4264x1075",
+        "servicePhone": "800461497"
+    },
+    "birthday": "1937-14-02",
+    "ip": "1.17.95.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Street continue store stand eye must. Thus research instead very rate discussion. Against party require.",
+        "bio": "Participant of occur government. Magazine section subject successful front top. Team play store high condition."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
