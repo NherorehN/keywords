@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Norris",
+    "age": 36,
+    "address": {
+        "street": "Timothy Estates",
+        "city": "Johnton",
+        "state": "Rhode Island",
+        "zip": "93296"
+    },
+    "contact": {
+        "phone": "6928470223",
+        "servicePhone": "800192830"
+    },
+    "birthday": "1989-29-03",
+    "ip": "4.199.105.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Because main ready. With window yes travel.\nBase project color dog. Under meeting specific. Left management few fire house admit across.",
+        "bio": "Weight general find into. Cell will property game more season because. Culture simply green accept."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
