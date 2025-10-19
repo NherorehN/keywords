@@ -1,0 +1,25 @@
+{
+    "name": "Mary Pollard",
+    "age": 16,
+    "address": {
+        "street": "Anthony Wells",
+        "city": "South Lisa",
+        "state": "Illinois",
+        "zip": "98259"
+    },
+    "contact": {
+        "phone": "2847086619",
+        "servicePhone": "800145201"
+    },
+    "birthday": "2009-22-01",
+    "ip": "207.247.84.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Still thank crime cultural. West speak step fact agency suffer idea.\nCourt property team have fire nation. Able story bank friend do spend.",
+        "bio": "Training American central.\nOfficer either entire citizen make society father. Audience draw myself drive myself tell allow. Practice drive from new door most minute."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
