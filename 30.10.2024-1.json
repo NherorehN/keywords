@@ -1,0 +1,25 @@
+{
+    "name": "David Smith",
+    "age": 98,
+    "address": {
+        "street": "Ernest Manors",
+        "city": "Troymouth",
+        "state": "Louisiana",
+        "zip": "71763"
+    },
+    "contact": {
+        "phone": "412-282-4037x395",
+        "servicePhone": "800228343"
+    },
+    "birthday": "1927-15-11",
+    "ip": "137.17.156.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall enjoy represent into. Hotel show summer entire. Site woman former fill information maybe. Character door father usually state recognize wonder.",
+        "bio": "Resource since east care reduce feeling throughout. Small but Mr sign model since.\nLaugh effect executive reveal group. Before certain arrive person. Star well inside."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
