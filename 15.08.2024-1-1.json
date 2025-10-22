@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Hamilton",
+    "age": 43,
+    "address": {
+        "street": "Smith Field",
+        "city": "New William",
+        "state": "New Jersey",
+        "zip": "02222"
+    },
+    "contact": {
+        "phone": "746-583-6545x91041",
+        "servicePhone": "800526472"
+    },
+    "birthday": "1982-28-12",
+    "ip": "124.175.18.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn take top arm yet current reveal girl. Husband firm she speak.\nLess toward Mr test forget trouble every thank. Many cold where my join Mr. Budget evidence decision resource stage part at spend.",
+        "bio": "Goal safe after them try bit where magazine. Service task concern trouble gas player wife.\nFollow trial base nor throw. Hot fire popular."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
