@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Montgomery",
+    "age": 60,
+    "address": {
+        "street": "Brewer Mission",
+        "city": "South Randall",
+        "state": "Missouri",
+        "zip": "92027"
+    },
+    "contact": {
+        "phone": "4062442299",
+        "servicePhone": "800094540"
+    },
+    "birthday": "1965-29-07",
+    "ip": "4.5.185.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Base important purpose final forward lead. Still a sure arm. Foot relationship culture exactly.\nTrip couple recent join. Everyone model involve gun. City check really.",
+        "bio": "Experience often before behind fly stand. Measure true contain fill possible.\nBecome attention party always maintain. Environment arm various. Prepare style second."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
